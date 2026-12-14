@@ -18,7 +18,7 @@ This repository contains different prediction and classification projects coveri
 | 06 | **Diabetes Prediction**             | Classification       | ML, Healthcare Analytics       |
 | 07 | **Telco Customer Churn Prediction** | Classification       | Customer Analytics             |
 | 08 | **IPL Prediction**                  | Predictive Analytics | Data Analysis, ML              |
-
+| 09 | Book Reading Prediction | Predicts average book ratings using Goodreads data | [View Project](Prediction_Model_09_Book_Reading_Prediction/) |
 > Each project is maintained in its own directory with the relevant notebooks, code, datasets, and supporting files.
 
 ---
@@ -148,6 +148,21 @@ The project explores historical match data to identify patterns and build predic
 * Model evaluation
 
 **Tools:** Python, Pandas, NumPy, Scikit-learn
+
+---
+
+### Prediction Model 09: Book Reading Prediction
+
+- **Objective:** Predict average book ratings using machine learning.
+- **Dataset:** Goodreads Books Dataset.
+- **Target Variable:** `average_rating`
+- **Features:** Number of pages, ratings count, text reviews count, language code, publisher, and reviews per rating.
+- **Algorithms:** Linear Regression and Random Forest Regressor.
+- **Evaluation Metrics:** MAE, RMSE, and R².
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
+- **Tools:** Python and Google Colab.
+- **Key Tasks:** Data preprocessing, exploratory data analysis, model training, performance comparison, feature importance, and sample predictions.
+- **[View Project](Prediction_Model_09_Book_Reading_Prediction/)**
 
 ---
 

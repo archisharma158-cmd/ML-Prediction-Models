@@ -21,6 +21,8 @@ This repository contains different prediction and classification projects coveri
 | 09 | Book Reading Prediction | Predicts average book ratings using Goodreads data | [View Project](Prediction_Model_09_Book_Reading_Prediction/) |
 > Each project is maintained in its own directory with the relevant notebooks, code, datasets, and supporting files.
 
+| 10 | Simple Linear Regression | Implements simple linear regression for prediction and relationship analysis | [View Project](Prediction_Model_10_Simple_Linear_Regression/) |
+
 ---
 
 ## 📂 Project Details
@@ -163,6 +165,20 @@ The project explores historical match data to identify patterns and build predic
 - **Tools:** Python and Google Colab.
 - **Key Tasks:** Data preprocessing, exploratory data analysis, model training, performance comparison, feature importance, and sample predictions.
 - **[View Project](Prediction_Model_09_Book_Reading_Prediction/)**
+
+---
+
+### Prediction Model 10: Simple Linear Regression
+
+- **Objective:** Build a regression model to predict a dependent variable using a single independent variable.
+- **Algorithm:** Simple Linear Regression.
+- **Concepts:** Regression analysis, correlation, best-fit line, coefficients and residuals.
+- **Workflow:** Data loading, exploratory data analysis, visualization, preprocessing, train-test split, model training and prediction.
+- **Evaluation:** Model performance analysis using regression evaluation metrics.
+- **Libraries:** Pandas, NumPy, Matplotlib and Scikit-learn.
+- **Language:** Python.
+- **Key Tasks:** Identify relationships between variables, fit a regression line, generate predictions and visualize model performance.
+- **[View Project](Prediction_Model_10_Simple_Linear_Regression/)**
 
 ---
 

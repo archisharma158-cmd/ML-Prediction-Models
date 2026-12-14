@@ -23,6 +23,8 @@ This repository contains different prediction and classification projects coveri
 
 | 10 | Simple Linear Regression | Implements simple linear regression for prediction and relationship analysis | [View Project](Prediction_Model_10_Simple_Linear_Regression/) |
 
+| 11 | Logistic Regression | Implements a classification model using Logistic Regression to predict categorical outcomes | [View Project](Prediction_Model_11_Logistic_Regression/) |
+
 ---
 
 ## 📂 Project Details
@@ -179,6 +181,20 @@ The project explores historical match data to identify patterns and build predic
 - **Language:** Python.
 - **Key Tasks:** Identify relationships between variables, fit a regression line, generate predictions and visualize model performance.
 - **[View Project](Prediction_Model_10_Simple_Linear_Regression/)**
+
+---
+
+### Prediction Model 11: Logistic Regression
+
+- **Objective:** Build a machine learning model to classify data into predefined categories.
+- **Algorithm:** Logistic Regression.
+- **Concepts:** Binary classification, sigmoid function, decision boundary and probability estimation.
+- **Workflow:** Data exploration, preprocessing, train-test split, model training and prediction.
+- **Evaluation Metrics:** Accuracy, Precision, Recall, F1-score and Confusion Matrix.
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn and Scikit-learn.
+- **Language:** Python.
+- **Key Tasks:** Classification, probability prediction and model performance evaluation.
+- **[View Project](Prediction_Model_11_Logistic_Regression/)**
 
 ---
 

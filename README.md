@@ -19,12 +19,12 @@ This repository contains different prediction and classification projects coveri
 | 07 | **Telco Customer Churn Prediction** | Classification       | Customer Analytics             |
 | 08 | **IPL Prediction**                  | Predictive Analytics | Data Analysis, ML              |
 | 09 | Book Reading Prediction | Predicts average book ratings using Goodreads data | [View Project](Prediction_Model_09_Book_Reading_Prediction/) |
-> Each project is maintained in its own directory with the relevant notebooks, code, datasets, and supporting files.
 
 | 10 | Simple Linear Regression | Implements simple linear regression for prediction and relationship analysis | [View Project](Prediction_Model_10_Simple_Linear_Regression/) |
 
 | 11 | Logistic Regression | Implements a classification model using Logistic Regression to predict categorical outcomes | [View Project](Prediction_Model_11_Logistic_Regression/) |
 
+> Each project is maintained in its own directory with the relevant notebooks, code, datasets, and supporting files.
 ---
 
 ## 📂 Project Details
